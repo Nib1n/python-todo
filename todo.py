@@ -6,14 +6,14 @@ Usage:
     python todo.py done 1
     python todo.py remove 1
 """
-
+#updated todo app.......................
 import json
 import sys
 from pathlib import Path
 
 DATA_FILE = Path(__file__).parent / "tasks.json"
 
-
+print("hii")
 def load_tasks():
     if DATA_FILE.exists():
         return json.loads(DATA_FILE.read_text(encoding="utf-8"))
